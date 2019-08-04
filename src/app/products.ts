@@ -21,6 +21,12 @@ export const productInventory = [
   }
 ];
 
+export interface productInterface {
+  name:string;
+  price: number;
+  description: string;
+
+}
 
 /*
 Copyright Google LLC. All Rights Reserved.
